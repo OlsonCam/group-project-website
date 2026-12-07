@@ -113,6 +113,18 @@ button:hover {
 .product {
     width: 250px;
 }
+.product img {
+    width: 200px;
+    height: auto;
+}
+.description-box {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #f4f6f9;
+    border-left: 4px solid #183653;
+    border-radius: 6px;
+    text-align: left;
+}
 
 .lesson {
     max-width: 600px;
